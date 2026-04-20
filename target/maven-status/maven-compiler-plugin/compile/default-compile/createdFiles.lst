@@ -1,5 +1,0 @@
-com\codex\jenkinshello\config\WebLogInterceptor.class
-com\codex\jenkinshello\controller\HelloController.class
-com\codex\jenkinshello\config\WebMvcConfig.class
-com\codex\jenkinshello\service\HelloService.class
-com\codex\jenkinshello\JenkinsHelloApplication.class

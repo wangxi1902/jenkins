@@ -6,6 +6,6 @@ import org.springframework.stereotype.Service;
 public class HelloService {
 
     public String getHelloMessage() {
-        return "Hello Jenkins";
+        return "Hello World";
     }
 }
